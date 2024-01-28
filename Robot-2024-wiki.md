@@ -7,5 +7,5 @@ To get a coop point the human player must press the coop button with the opposin
 
 
 
-[Climb](https://github.com/FrcTeam4919/Robot_2024/wiki/Climb)
+
 
