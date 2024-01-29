@@ -88,3 +88,14 @@
 - radio
 
 - power--WRM SV
+***
+
+> DIO & Motor
+
+- 0,l - LB
+
+- 2,3 - LF
+
+- 4,5 - RB
+
+- 6,7 - RF
