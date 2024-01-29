@@ -9,13 +9,13 @@
 
 > Solenoids 
 
-1-pickup Left,
+- 1-pickup Left,
 
-1-pickup Right,
+- 1-pickup Right,
 
-1-Shoot Left,
+- 1-Shoot Left,
 
-1-Shoot Right
+- 1-Shoot Right
 
 ***
 > 6 redline motors controlled by Victor SPX
@@ -26,7 +26,7 @@
 
 - 4 for climb- (2 per gearbox)(2)
 
--4 for steer (LF, LB, RF, RB)
+- 4 for steer (LF, LB, RF, RB)
 
 ***
 > RSI
@@ -43,7 +43,7 @@
 
 - power PDP,
 
--ethernet switch
+- ethernet switch
 
 ***
 > 8 motors : drive
