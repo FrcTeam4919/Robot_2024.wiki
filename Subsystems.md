@@ -1,5 +1,5 @@
-swerve base
-pickup
-shooter
-climb
-lime light
+* swerve base
+* pickup
+* shooter
+* climb
+* lime light
