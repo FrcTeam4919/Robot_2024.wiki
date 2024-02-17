@@ -3,11 +3,11 @@
 
 * Pickup Motor & Double Solenoids
 
-| Pickup Motor | Pick |
+| Pickup Motor Name | Pick |
 | --------- | --------- |
 | Motor Channel | 14 |
 
 
 | Double Solenoid Names | Intake1 | Intake2 |
 | --------- | --------- | --------- |
-| Solenoid ports | Port1, Port2 | Port3, Port4 | 
+| Double Solenoid Ports | Port1, Port2 | Port3, Port4 | 
