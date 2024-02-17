@@ -9,4 +9,4 @@
 
 | Double Solenoid Names | ShootDown1 | ShootDown2 |
 | --------- | --------- | --------- |
-| Double Solenoid Ports | 5, 6 | 7, 8 |
+| Double Solenoid Ports | Port5, Port6 | Port7, Port8 |
