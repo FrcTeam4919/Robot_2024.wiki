@@ -5,7 +5,7 @@
 
 | Pickup Motor Name | Pick |
 | --------- | --------- |
-| Motor Channel | 14 |
+| Motor Port | 14 |
 
 
 | Double Solenoid Names | Intake1 | Intake2 |
