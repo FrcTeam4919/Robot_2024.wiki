@@ -1,7 +1,7 @@
 1 piston,
 2 motor(two forward speeds, one backwards )
 
-* shoot motor & Double Solenoid
+* Shoot Motor & Double Solenoid
 
 | Shoot Motor Name | Shoot |
 | --------- | --------- |
