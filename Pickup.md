@@ -3,3 +3,7 @@
 
 * Pickup Motor & Double Solenoids
 
+| Pickup Motor | Pick |
+| --------- | --------- |
+| Motor Channel | 14 |
+
