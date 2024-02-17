@@ -3,5 +3,8 @@ Need gearbox orientation,
 2 motors to 1 gearbox(motor controller groups),
 LIME LIGHT.
 
-* motor controller ports:
-(kRClm1=9, kRClm2=10, kRClm3=11, kRClm4=12)
+* motor controller ports
+
+|Motor constant name|RightClimb1| RightClimb2| LeftClimb1| LeftClimbmotor2|
+| --------- | --------- | --------- | --------- | --------- |
+| Motor constant port | 9 | 10 | 11 | 12 |
