@@ -1,2 +1,4 @@
-1 piston,
+2 pistons,
 1 motor(two directions)
+
+* motor 
