@@ -4,4 +4,4 @@ Need gearbox orientation,
 LIME LIGHT.
 
 * motor controller ports:
-(9, 10, 11, 12)
+(kRClm1=9, kRClm2=10, kRClm3=11, kRClm4=12)
