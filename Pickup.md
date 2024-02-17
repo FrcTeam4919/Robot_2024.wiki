@@ -8,3 +8,6 @@
 | Motor Channel | 14 |
 
 
+| Double Solenoid Names | Intake1 | Intake2 |
+| --------- | --------- | --------- |
+| Solenoid ports | Port1, Port2 | Port3, Port4 | 
