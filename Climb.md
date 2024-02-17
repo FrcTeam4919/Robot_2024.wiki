@@ -5,6 +5,6 @@ LIME LIGHT.
 
 * motor controller ports
 
-|Motor constant name|RightClimb1| RightClimb2| LeftClimb1| LeftClimbmotor2|
+|Motor constant name|RightClimb1| RightClimb2| LeftClimb1| LeftClimb2|
 | --------- | --------- | --------- | --------- | --------- |
 | Motor constant port | 9 | 10 | 11 | 12 |
