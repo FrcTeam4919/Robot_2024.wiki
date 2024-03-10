@@ -7,4 +7,4 @@ LIME LIGHT.
 
 |Motor constant name|RightClimb1| RightClimb2| LeftClimb1| LeftClimb2|
 | --------- | --------- | --------- | --------- | --------- |
-| Motor constant port | 9 | 10 | 11 | 12 |
+| Motor constant port | 5 | 6 | 9 | 10 |
