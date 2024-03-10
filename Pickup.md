@@ -8,6 +8,6 @@
 | Motor Port | 14 |
 
 
-| Double Solenoid Names | Intake1 | Intake2 |
-| --------- | --------- | --------- |
-| Double Solenoid Ports | Port1, Port2 | Port3, Port4 | 
+| Double Solenoid Names | Intake1 | 
+| --------- | --------- | 
+| Double Solenoid Ports | Port1, Port2 | 
