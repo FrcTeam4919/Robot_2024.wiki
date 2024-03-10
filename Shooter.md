@@ -5,7 +5,7 @@
 
 | Shoot Motor Name | Shoot |
 | --------- | --------- |
-| Motor Port | 13 |
+| Motor Port | 4 |
 
 | Double Solenoid Names | ShootDown1 | ShootDown2 |
 | --------- | --------- | --------- |
